@@ -9,7 +9,7 @@ import SwiftUI
 
 struct SidebarView: View {
     let userCreatedGroups: [TaskGroup]
-    @Binding var selection: TaskSection.all
+    @Binding var selection: TaskSection
     
     var body: some View {
         List(selection: $selection) {
@@ -26,6 +26,17 @@ struct SidebarView: View {
                         .tag(TaskSection.list(group))
                 }
             }
+        }
+        .safeAreaInset(edge: .bottom) {
+            Button(action: {
+                //
+            }, label: {
+                Label("Add Group", systemImage: "plus.circle")
+            })
+            .buttonStyle(.borderless)
+            .foregroundStyle(.accent)
+            .padding()
+            .frame(maxWidth: .infinity, alignment: .leading)
         }
     }
 }
