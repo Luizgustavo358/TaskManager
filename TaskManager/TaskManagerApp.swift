@@ -34,7 +34,6 @@ struct TaskManagerApp: App {
                 .frame(minWidth: 200, idealWidth: 300, minHeight: 200)
         }
         .defaultPosition(.leading)
-        #endif
         
         // MARK: - Settings Section
         Settings {
@@ -48,5 +47,6 @@ struct TaskManagerApp: App {
                 //
             }
         }
+        #endif
     }
 }

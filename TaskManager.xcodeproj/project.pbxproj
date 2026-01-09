@@ -10,9 +10,22 @@
 		EB6EF29C2F0F190A007CA770 /* TaskManager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TaskManager.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		EB82F76E2F10776600269E96 /* Exceptions for "TaskManager" folder in "TaskManager" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				TaskManager.xcdatamodeld,
+			);
+			target = EB6EF29B2F0F190A007CA770 /* TaskManager */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		EB6EF29E2F0F190A007CA770 /* TaskManager */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				EB82F76E2F10776600269E96 /* Exceptions for "TaskManager" folder in "TaskManager" target */,
+			);
 			path = TaskManager;
 			sourceTree = "<group>";
 		};

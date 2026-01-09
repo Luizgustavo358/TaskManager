@@ -8,7 +8,7 @@
 import SwiftUI
 
 struct ContentView: View {
-    @State private var selection: TaskSection? = TaskSection.all
+    @State private var selection: TaskSection? = TaskSection.initialValue
     @State private var allTasks = Task.examples()
     @State private var userCreatedGroups: [TaskGroup] = TaskGroup.examples()
     @State private var searchTerm: String = ""
